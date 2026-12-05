@@ -225,6 +225,28 @@
   <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcogalimberti.com/acadiaNP_fr.html"/>
 </url>
 
+<!-- DRY TORTUGAS -->
+<url>
+  <loc>https://www.marcogalimberti.com/dryTortugasNP.html</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.marcogalimberti.com/dryTortugasNP.html"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://www.marcogalimberti.com/dryTortugasNP_it.html"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcogalimberti.com/dryTortugasNP_fr.html"/>
+</url>
+
+<url>
+  <loc>https://www.marcogalimberti.com/dryTortugasNP_it.html</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.marcogalimberti.com/dryTortugasNP.html"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://www.marcogalimberti.com/dryTortugasNP_it.html"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcogalimberti.com/dryTortugasNP_fr.html"/>
+</url>
+
+<url>
+  <loc>https://www.marcogalimberti.com/dryTortugasNP_fr.html</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.marcogalimberti.com/dryTortugasNP.html"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://www.marcogalimberti.com/dryTortugasNP_it.html"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcogalimberti.com/dryTortugasNP_fr.html"/>
+</url>
+
 <!-- EVERGLADES -->
 <url>
   <loc>https://www.marcogalimberti.com/evergladesNP.html</loc>
