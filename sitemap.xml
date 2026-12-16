@@ -157,6 +157,28 @@
   <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcogalimberti.com/blog/DrivingRoadsOfTheSmokies_fr.html"/>
 </url>
 
+<!-- ARTICOLO Dry Tortugas - Camping at Keys' End -->
+<url>
+  <loc>https://www.marcogalimberti.com/blog/CampingKeysEnd.html</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.marcogalimberti.com/blog/blog/CampingKeysEnd.html"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://www.marcogalimberti.com/blog/CampingKeysEnd_it.html"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcogalimberti.com/blog/CampingKeysEnd_fr.html"/>
+</url>
+
+<url>
+  <loc>https://www.marcogalimberti.com/blog/CampingKeysEnd_it.html</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.marcogalimberti.com/blog/blog/CampingKeysEnd.html"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://www.marcogalimberti.com/blog/CampingKeysEnd_it.html"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcogalimberti.com/blog/CampingKeysEnd_fr.html"/>
+</url>
+
+<url>
+  <loc>https://www.marcogalimberti.com/blog/CampingKeysEnd_fr.html</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://www.marcogalimberti.com/blog/blog/CampingKeysEnd.html"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://www.marcogalimberti.com/blog/CampingKeysEnd_it.html"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://www.marcogalimberti.com/blog/CampingKeysEnd_fr.html"/>
+</url>
+
   <!-- PHOTOS -->
   <url>
     <loc>https://www.marcogalimberti.com/photos.html</loc>
